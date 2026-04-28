@@ -63,7 +63,51 @@ h3{
     
 }
 
+/* Container to hold the cards side-by-side */
+.card-wrapper {
+  display: flex;
+  justify-content: center; /* Centers the cards horizontally */
+  gap: 20px;               /* Adds space between the two cards */
+  margin-top: 20px;
+  padding: 0 10%;          /* Matches your title/nav margins */
+}
 
+.card, .card2 {
+  flex: 1;                 /* Makes both cards take up equal width */
+  max-width: 400px;        /* Prevents cards from becoming too wide */
+  background-color: white; /* Optional: adds background to the card */
+  border-radius: 5px;      /* Optional: rounds the corners */
+}
+
+
+
+.card {
+ 
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+}
+.card2 {
+ 
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+    
+}
+
+.card2:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container2 {
+  padding: 2px 16px;
+}
 
 
 ul{
